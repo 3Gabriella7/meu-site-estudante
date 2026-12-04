@@ -1,0 +1,404 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fb;
+    color: #202633;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* PÁGINA DE CONSULTA */
+
+.consulta {
+    background: white;
+    width: 100%;
+    max-width: 510px;
+    padding: 55px 32px;
+    border: 1px solid #e1e4e9;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.etiqueta {
+    display: inline-block;
+    background: #f3f3f3;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 30px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #354b85;
+    margin-bottom: 35px;
+}
+
+.consulta h1 {
+    font-size: 27px;
+    margin-bottom: 12px;
+}
+
+.consulta > p {
+    color: #687080;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+form {
+    text-align: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d9dde4;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #354b85;
+}
+
+form small {
+    display: block;
+    color: #7c8491;
+    margin-top: 9px;
+}
+
+button {
+    width: 100%;
+    background: #191919;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 15px;
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #354b85;
+}
+
+.rodape {
+    border-top: 1px solid #e5e5e5;
+    margin-top: 25px;
+    padding-top: 25px;
+    color: #818895;
+    font-size: 12px;
+}
+
+
+/* LOGO DA PÁGINA INICIAL */
+
+.logo-inicial {
+    width: 125px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto 30px;
+}
+
+/* LOGO DA PÁGINA DA CARTEIRINHA */
+
+.logo-card {
+    width: 130px;
+    height: auto;
+    object-fit: contain;
+    margin-left: auto;
+    display: block;
+}
+
+
+/* PÁGINA DA CARTEIRINHA */
+
+.carteirinha {
+    background: rgb(210, 217, 233);
+    width: 100%;
+    max-width: 460px;
+    padding: 30px;
+    border: 1px solid #e1e4e9;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.logos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0 30px;
+}
+
+.logos .logo {
+    margin: 0;
+}
+
+.selo {
+    background: #e9edf8;
+    color: #354b85;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.carteirinha h2 {
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+.conteudo-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.foto {
+    background: #e9edf4;
+    width: 45%;
+    min-height: 180px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #64718b;
+    font-weight: bold;
+}
+
+.foto small {
+    font-size: 10px;
+    margin-top: 8px;
+}
+
+.qr {
+    background: #f1f1f1;
+    width: 45%;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.qr-placeholder {
+    width: 95px;
+    height: 95px;
+    background: #354b85;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.qr small {
+    font-size: 9px;
+    font-weight: bold;
+}
+
+.dados {
+    background: #f4f5f8;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    line-height: 1.9;
+    font-size: 12px;
+}
+
+.dados h3 {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.ano {
+    text-align: right;
+    color: #354b85;
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.validade {
+    color: #000000;
+    font-size: 10px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.logo-card {
+    width: 130px;
+    height: auto;
+    object-fit: contain;
+    margin-left: auto;
+    display: block;
+}
+
+
+/* CARTEIRINHA DEMONSTRATIVA */
+
+.carteirinha {
+    position: relative;
+    overflow: hidden;
+    background: #D2D9E9;
+    width: 100%;
+    max-width: 460px;
+    padding: 25px 30px;
+    border-radius: 18px;
+    text-align: center;
+}
+
+.faixa-superior {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 95px;
+    background: #BD5A9B;
+    opacity: 0.8;
+    clip-path: polygon(0 65%, 55% 0, 100% 0, 100% 30%, 0 100%);
+    z-index: 0;
+}
+
+.carteirinha > *:not(.faixa-superior) {
+    position: relative;
+    z-index: 1;
+}
+
+.carteirinha h2 {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.logos-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.logos-card img {
+    width: 42%;
+    max-height: 65px;
+    object-fit: contain;
+}
+
+.conteudo-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.foto-estudante {
+    width: 45%;
+    height: 195px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.qr {
+    background: white;
+    width: 45%;
+    min-height: 195px;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+#qrcode {
+    padding: 8px;
+    background: white;
+}
+
+.qr small {
+    font-size: 9px;
+    font-weight: bold;
+}
+
+.dados {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    line-height: 1.8;
+    font-size: 12px;
+}
+
+.dados h3 {
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.ano {
+    text-align: right;
+    color: #4169E1;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.validade {
+    font-size: 11px;
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+
+.voltar {
+    display: block;
+    background: #191919;
+    color: white;
+    padding: 14px;
+    border-radius: 9px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.validade1 {
+    color: #000000;
+    font-size: 9px;
+    font-weight: normal;
+    margin: 10px 0;
+} 
+@media (max-width: 480px) {
+    .consulta,
+    .carteirinha {
+        padding: 25px 20px;
+    }
+
+    .consulta h1 {
+        font-size: 23px;
+    }
+}

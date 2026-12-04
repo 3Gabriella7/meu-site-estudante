@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINHA CARTEIRINHA DE ESTUDANTE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="consulta">
+
+            <span class="etiqueta">CONSULTA RÁPIDA</span>
+
+            <img src="logo.png" alt="Logo do projeto" class="logo-inicial">
+
+            <h1>Encontrar carteirinha</h1>
+
+            <p>
+                Digite o CPF ou o código de uso (Nº da CIE)
+                para localizar a carteirinha de demonstração.
+            </p>
+
+            <form id="formConsulta">
+
+                <label for="codigo">
+                    CPF ou código de uso (Nº da CIE)
+                </label>
+
+                <input
+                    type="text"
+                    id="codigo"
+                    placeholder="000.000.000-00"
+                    required
+                >
+
+                <small>
+                    Informe o CPF (com ou sem pontuação) ou o código de uso.
+                </small>
+
+                <button type="submit">
+                    Buscar carteirinha
+                </button>
+
+            </form>
+
+            <div class="rodape">
+                Problemas para encontrar? Verifique se o CPF ou o código de uso foi informado corretamente.
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

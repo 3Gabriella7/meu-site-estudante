@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MINHA CARTEIRINHA DE ESTUDANTE</title>
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+
+<body>
+
+    <main class="container">
+
+        <section class="carteirinha">
+
+            <div class="faixa-superior"></div>
+
+            <h2>MINHA CARTEIRINHA DE ESTUDANTE</h2>
+
+            <div class="logos-card">
+
+                <img src="logo-dne.webp" alt="Logo ilustrativa">
+
+                <img src="logo.png" alt="Logo ilustrativa FESN">
+
+            </div>
+
+            <div class="conteudo-card">
+
+                <img
+                    src="estudante.webp"
+                    alt="Foto ilustrativa de estudante"
+                    class="foto-estudante"
+                >
+
+                <div class="qr">
+                    <div id="qrcode"></div>
+                    <small>Nº DA CIE <br>
+
+86F4JWA3</small>
+                </div>
+
+            </div>
+
+            <div class="dados">
+
+                <h3>ANELE SOPHIA DE ARRUDA</h3>
+
+                <p><strong>INSTITUIÇÃO:</strong> IFRS</p>
+                <p><strong>CURSO:</strong>  FINANÇAS PESSOAIS</p>
+                <p><strong>TIPO DE CURSO:</strong> ED PROFISSIONAL</p>
+
+                <br>
+
+                <p><strong>CPF:</strong> 46865565894</p>
+                <p><strong>NASCIMENTO:</strong> 21/11/2007</p>
+                <p><strong>VALIDADE:</strong> 31/03/2027
+</p>
+
+                <div class="ano">2026</div>
+
+            </div>
+
+            <div class="validade">
+               FEDERACAO DOS ESTUDANTES NACIONAL
+            </div>
+             <div class="validade1">
+               Valide seu DNE em: validadordnefesn.org.br
+
+            </div>
+
+            <a href="index.html" class="voltar">
+                Voltar à consulta
+            </a>
+
+        </section>
+
+    </main>
+
+    <script>
+        new QRCode(document.getElementById("qrcode"), {
+            text: "MODELO-DEMONSTRATIVO-SEM-VALIDADE",
+            width: 120,
+            height: 120
+        });
+    </script>
+
+</body>
+</html>
